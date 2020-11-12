@@ -13,7 +13,7 @@ Current implemented effects are:
 * Emboss 
 * Adaptive thresholding & auto thresholding
 
-If you want to implement your own custom effects you just need to create a class that inherits the abstract class "AbstractEffect", through reflection your image effect should show up in the image processer and all public variables should be editable.
+If you want to implement your own custom effects you just need to create a class that inherits from the abstract class "AbstractEffect", through reflection your image effect should show up in the image processer and all public variables should be editable.
 
 # Setup
 If you want to use this tool make sure that in the texture import settings you check read/write enable and to set the 
