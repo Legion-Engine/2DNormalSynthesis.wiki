@@ -16,4 +16,6 @@ Current implemented effects are:
 If you want to implement your own custom effects you just need to create a class that inherits from the abstract class "AbstractEffect", through reflection your image effect should show up in the image processer and all public variables should be editable.
 
 # Setup
-If you want to use this tool make sure that in the texture import settings you check read/write enable and to set the 
+If you want to use this tool make sure that the texture you want to use has "Read/Write Enabled" checked under advanced settings.
+The Editor window "Normal Generator" should be found under the new dropdwon Texture processor. 
+Exporting the normal map will exort it your asset root folder, make sure to refresh the unity project view to find the new file.
