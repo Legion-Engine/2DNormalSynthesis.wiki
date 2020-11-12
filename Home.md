@@ -8,10 +8,12 @@ In order to reduce workload for artists and since I wanted to use 2D Sprite norm
 # Background
 In order to generate normal maps I grayscale the input texture and based on the difference on the x & y axis create a normal vector.
 To improve the results I imported [ImageMagick](https://imagemagick.org/index.php) to enable easy to implement image effects.
-Current implemented effects are 
+Current implemented effects are:
 * gaussian blur 
 * Emboss 
 * Adaptive thresholding & auto thresholding
+
+If you want to implement your own custom effects you just need to create a class that inherits the abstract class "AbstractEffect", through reflection your image effect should show up in the image processer and all public variables should be editable.
 
 # Setup
 If you want to use this tool make sure that in the texture import settings you check read/write enable and to set the 
