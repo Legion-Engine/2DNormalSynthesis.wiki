@@ -18,4 +18,4 @@ If you want to implement your own custom effects you just need to create a class
 # Setup
 If you want to use this tool make sure that the texture you want to use has "Read/Write Enabled" checked under advanced settings.
 The Editor window "Normal Generator" should be found under the new dropdwon Texture processor. 
-Exporting the normal map will exort it your asset root folder, make sure to refresh the unity project view to find the new file.
+Exporting the normal map will exort it to your asset root folder, make sure to refresh the unity project view to find the newly exported file.
